@@ -1,7 +1,6 @@
 {
   "redirects": [
-    { "source": "/resume", "destination": "/resources/Hardik_Goel_Resume.pdf", "permanent": false },
-    { "source": "/resume.pdf", "destination": "/resources/Hardik_Goel_Resume.pdf", "permanent": false }
+    { "source": "/resume.pdf", "destination": "/resources/Hardik_Goel_Resume_2026_Q3.1.pdf", "permanent": false }
   ],
   "headers": [
     {

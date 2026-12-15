@@ -206,8 +206,11 @@ No dependencies, Python stdlib only. Thin/placeholder posts are skipped.
 
 # Resume
 
-`/resume` redirects to the PDF at `resources/Hardik_Goel_Resume.pdf` (see `vercel.json`).
-A web version of the same content is kept at `resume/index.html`.
+`/resume` serves the web version at `resume/index.html`, whose "Download PDF"
+button links directly to the source-of-truth PDF at
+`resources/Hardik_Goel_Resume_2026_Q3.1.pdf`. `/resume.pdf` redirects straight
+to that PDF (see `vercel.json`). Content on `resume/index.html` and `index.html`
+is kept in sync with that PDF, not generated from it automatically.
 
 # Self-hosted fonts (perf)
 
