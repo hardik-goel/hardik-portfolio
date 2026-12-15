@@ -2,8 +2,6 @@ const MODELS = [
   'google/gemma-4-31b-it:free',
   'qwen/qwen3.8-27b:free',
   'nvidia/nemotron-3-super-120b-a12b:free',
-  'google/gemma-4-26b-a4b-it:free',
-  'thinkingmachines/inkling-small:free',
 ];
 
 export default async function handler(req, res) {
@@ -35,7 +33,8 @@ export default async function handler(req, res) {
       },
       body: JSON.stringify({
         // Free tiers come and go, and individual providers rate-limit; OpenRouter
-        // falls through this list in order until one answers.
+        // falls through this list in order until one answers. OpenRouter caps
+        // the `models` array at 3 entries; more returns a 400.
         model: process.env.OPENROUTER_MODEL || MODELS[0],
         models: process.env.OPENROUTER_MODEL ? undefined : MODELS,
         max_tokens: 800,
